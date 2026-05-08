@@ -1,0 +1,21 @@
+.container {
+	margin-top: 2rem;
+	/* width: min(100% - 48px, 1200px); */
+	margin-inline: auto;
+	padding-block: 32px;
+}
+
+.layout {
+	display: grid;
+	grid-template-columns:  minmax(0, 1fr) 180px;
+	gap: 10rem;
+
+		@media (max-width: 800px) {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		.sidebar {
+			order: -1;
+		}
+	}
+}
+

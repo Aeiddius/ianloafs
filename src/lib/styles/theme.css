@@ -1,0 +1,12 @@
+html {
+    color-scheme: light;
+    color: var(--color-text);
+}
+
+html[data-theme='dark'] {
+    color-scheme: dark;
+
+    --color-bg: var(--black);
+    --color-fg: var(--white);
+    --color-text: var(--white);
+}
